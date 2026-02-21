@@ -1,0 +1,16 @@
+# Django
+venv/
+__pycache__/
+db.sqlite3
+*.pyc
+
+# Ignore migrations (NOT recommended for production)
+**/migrations/*
+!**/migrations/__init__.py
+
+# React
+node_modules/
+build/
+
+# Environment variables
+.env
